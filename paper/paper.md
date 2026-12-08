@@ -10,15 +10,15 @@ authors:
   - name: Eve M. Vavagiakis
     orcid: 0000-0002-2105-7589
     equal-contrib: true
-    affiliation: "1, 2" 
+    affiliation: "1, 2"
   - name: Samuel D. McDermott
     orcid: 0000-0001-5513-1938
     equal-contrib: true
-    affiliation: "3, 9"
+    affiliation: "3, 8"
   - name: Humna Awan
     orcid: 0000-0003-2296-7717
     equal-contrib: true
-    affiliation: "4, 5" 
+    affiliation: "4, 5"
   - name: Elaine Y. Ran
     orcid: 0009-0007-1681-4745
     equal-contrib: true
@@ -26,22 +26,22 @@ authors:
   - name: Kush Banker
     orcid: 0009-0000-8099-2609
     equal-contrib: true
-    affiliation: "6" 
+    affiliation: "6"
   - name: Samantha Usman
     orcid: 0000-0003-0918-7185
     equal-contrib: true
-    affiliation: "3" 
+    affiliation: "3"
   - name: Camille Avestruz
     orcid: 0000-0001-8868-0810
     equal-contrib: true
-    affiliation: "4, 5" 
+    affiliation: "4, 5"
   - name: Brian D. Nord
     orcid: 0000-0001-6706-8972
     equal-contrib: true
-    affiliation: "3, 6, 8" 
+    affiliation: "3, 6, 7"
 
 affiliations:
- - name: Department of Physics, Duke University, Durham, NC 27708, USA 
+ - name: Department of Physics, Duke University, Durham, NC 27708, USA
    index: 1
  - name: Department of Physics, Cornell University, Ithaca, NY 14853, USA
    index: 2
@@ -53,17 +53,14 @@ affiliations:
    index: 5
  - name: Department of Physics, The College, University of Chicago, 5801 S Ellis Ave, Chicago, IL 60637
    index: 6
- - name: Kavli Institute for Cosmological Physics, University of Chicago, 5801 S Ellis Ave, Chicago, IL 60637
-   index: 7
  - name: Fermi National Accelerator Laboratory, Batavia, IL 60510, USA
-   index: 8
+   index: 7
  - name: Enterprise AI Research, Center for AI and Insights, The Vanguard Group
-   index: 9
+   index: 8
 date: 12 July 2024
 bibliography: paper.bib
 
-Authors: E. M. Vavagiakis, S. McDermott, H. Awan, E. Ran, K. Banker, S. Usman, C. Avestruz, Brian Nord
-
+Authors: E. M. Vavagiakis, S. McDermott, H. Awan, E. Ran, K. Banker, S. Usman, C. Avestruz, B. Nord
 
 ---
 
