@@ -45,9 +45,9 @@ affiliations:
    index: 1
  - name: Department of Physics, Cornell University, Ithaca, NY 14853, USA
    index: 2
- - name: Department of Astronomy and Astrophysics University of Chicago, Chicago, IL
+ - name: Department of Astronomy and Astrophysics, University of Chicago, Chicago, IL
    index: 3
- - name: Department of Physics University of Michigan, Ann Arbor, MI 48109
+ - name: Department of Physics, University of Michigan, Ann Arbor, MI 48109
    index: 4
  - name: Leinweber Center for Theoretical Physics, University of Michigan, Ann Arbor, MI 48109
    index: 5
@@ -69,7 +69,7 @@ Authors: E. M. Vavagiakis, S. McDermott, H. Awan, E. Ran, K. Banker, S. Usman, C
 
 Current and upcoming measurements of the cosmic microwave background (CMB), the oldest observable light in the universe, elucidate the fundamental physics of our universe, including the development of large-scale structure. Galaxy clusters are the largest gravitationally bound structures in our universe and serve as powerful probes of this large-scale structure [@BardeenBond:1986; @BondMyers:1996; @Bond:1996]. Through measurements of galaxy clusters, we can derive insights into the growth of structure and place significant constraints on cosmology. Simulations of galaxy clusters that are well-matched to upcoming data sets are a key tool for addressing systematics (e.g., cluster mass inference) that limit current and future cluster-based cosmology constraints. However, most state-of-the-art simulations are too computationally intensive to produce multiple versions of significant systematic effects: from underlying gas physics to observational modeling uncertainties. 
 
-We present DeepSZSim, a novel user-friendly Python framework for generating simulations of the CMB and the thermal Sunyaev–Zel’dovich (tSZ) effect in galaxy clusters, which is  based on average galaxy cluster thermal pressure profile models. DeepSZSim includes CMB power spectra generation using CAMB [@Lewis:1999bs; @Howlett:2012mh] and simulated CMB temperature maps using `namaster` [@alonsoUnifiedPseudoC_2019], as well as tSZ signal modeling, instrument beam convolution, and noise. By tuning the input parameters based on a cosmology, distributions of halo mass and redshift, and experiment properties (e.g., map depth and observation frequency), users are able to generate a variety of simulated primary and secondary CMB anisotropy images. These simulations offer a fast and flexible method for generating large datasets to test mass inference methods like machine learning and simulation-based inference. 
+We present DeepSZSim, a novel user-friendly Python framework for generating simulations of the CMB and the thermal Sunyaev–Zel’dovich (tSZ) effect in galaxy clusters, which is  based on average galaxy cluster thermal pressure profile models. DeepSZSim includes CMB power spectra generation using CAMB [@Lewis:1999bs; @Howlett:2012mh] and simulated CMB temperature maps using `NaMaster` [@alonsoUnifiedPseudoC_2019], as well as tSZ signal modeling, instrument beam convolution, and noise. By tuning the input parameters based on a cosmology, distributions of halo mass and redshift, and experiment properties (e.g., map depth and observation frequency), users are able to generate a variety of simulated primary and secondary CMB anisotropy images. These simulations offer a fast and flexible method for generating large datasets to test mass inference methods like machine learning and simulation-based inference. 
 
 # Statement of Need
 
@@ -77,7 +77,7 @@ We present DeepSZSim, a novel user-friendly Python framework for generating simu
 
 Overall, most software and simulations are difficult to access, especially for researchers new to these subjects, including students: they are not publicly available and are difficult to install. There is a need for codebases that are accessible, inexpensive, and multi-fidelity. 
 
-While lacking the fidelity of N-body simulations, DeepSZSim meets a need for a user-friendly, fast, and realistic simulation of CMB primary anisotropies via DeepCMBSim ^[https://github.com/deepskies/DeepCMBsim], alongside tSZ signal modeling with highly customizable observational inputs. This is valuable for building and testing a wide range of models for the classification and detection of CMB-related objects like SZ clusters. This is particularly useful for machine learning settings, which typically require a large amount of data, which is often not available from N-body simulations. DeepSZSim is currently being used by Deep Skies researchers to generate large catalogs of CMB+tSZ signal submaps to study galaxy cluster parameter inference via simulation-based inference. 
+While lacking the fidelity of N-body simulations, DeepSZSim meets a need for a user-friendly, fast, and realistic simulation of CMB primary anisotropies via DeepCMBSim^[https://github.com/deepskies/DeepCMBsim], alongside tSZ signal modeling with highly customizable observational inputs. This is valuable for building and testing a wide range of models for the classification and detection of CMB-related objects like SZ clusters. This is particularly useful for machine learning settings, which typically require a large amount of data, which is often not available from N-body simulations. DeepSZSim is currently being used by Deep Skies researchers to generate large catalogs of CMB+tSZ signal submaps to study galaxy cluster parameter inference via simulation-based inference. 
 
 # Features
 
@@ -85,7 +85,7 @@ The DeepSZSim package uses the DeepCMBSim package to simulate large-scale modes 
 
 The full package workflow is demonstrated in \autoref{fig:workflow}. 
 
-![Software workflow for the `DeepSZSim` package, including the elements of `DeepCMBsim`.\label{fig:workflow}](figures/DeepSZSim_Workflow.png)
+![Software workflow for the `DeepSZSim` package, including the elements of `DeepCMBSim`.\label{fig:workflow}](figures/DeepSZSim_Workflow.png)
 
 
 
@@ -104,13 +104,13 @@ We present examples of the primary outputs from `DeepCMBSim` in  \autoref{fig:cm
 
 ## SZ Cluster Simulation
 
-`DeepSZsim` includes code for producing fast simulations of the thermal SZ effect for galaxy halos of varying mass and redshift, based on average thermal pressure profile fits from @Battaglia:2012. The output is an array of simulated submaps of the tSZ effect associated with galaxy halos, which can include simulated CMB, instrument beam convolution, and/or white noise. 
+`DeepSZSim` includes code for producing fast simulations of the thermal SZ effect for galaxy halos of varying mass and redshift, based on average thermal pressure profile fits from @Battaglia:2012. The output is an array of simulated submaps of the tSZ effect associated with galaxy halos, which can include simulated CMB, instrument beam convolution, and/or white noise. 
 
 The user provides inputs to generate an array of redshift and mass ($M_{200}$) for dark matter halos, the desired pixel and submap size for the output submaps, and inputs such as experiment properties (observation frequency, noise level, beam size) and a cosmological model. These inputs are easily customizable, or the user can run defaults based on the Atacama Cosmology Telescope [@ACT:2021] and Planck cosmology [@Planck:2018vyg]. Cosmology computations depend on `colossus` [@Colossus:2018] and `astropy` [@Astropy:2013].
 
 From these inputs, pressure profiles, Compton-y profiles, and tSZ signal maps are generated for the dark matter halo array [@Kaiser:1986; @Arnaud:2010; @Battaglia:2012]. Simulated CMB primary anisotropy maps can be generated through a dependency on `DeepCMBSim`. Final simulated submaps can include instrument beam convolution and white noise [@actnotebooks:2015]. Plotting functions for the simulations and an aperture photometry filter are included as tools. The submap handling functions rely on `pixell` [@pixell:2024].
 
-![Example outputs for the `DeepSZsim` package for a set of masses, redshifts, and noise configurations.\label{fig:sz}](figures/SZCluster_Examples.png)
+![Example outputs for the `DeepSZSim` package for a set of masses, redshifts, and noise configurations.\label{fig:sz}](figures/SZCluster_Examples.png)
 
 We present examples of the primary outputs from `DeepSZSim` in \autoref{fig:sz}. 
 
@@ -119,13 +119,13 @@ We present examples of the primary outputs from `DeepSZSim` in \autoref{fig:sz}.
 *E. M. Vavagiakis*: methodology, software, writing, supervision.
 *S. D. McDermott*: methodology, software, writing, supervision. 
 *H. Awan*: methodology, software, writing. 
-*E. Y. Ran*: methodology, software
-*K. Banker*: methodology, software
-*S. Usman*: methodology, software
-*C. Avestruz*: conceptualization, methodology, project administration, funding acquisition, supervision, writing 
+*E. Y. Ran*: methodology, software.
+*K. Banker*: methodology, software.
+*S. Usman*: methodology, software.
+*C. Avestruz*: conceptualization, methodology, project administration, funding acquisition, supervision, writing.
 *B. Nord*: conceptualization, methodology, project administration, funding acquisition, supervision, writing.
 
-For contributions, questions, or maintainance, contact: E. M. Vavagiakis (ev66 [at] cornell [dot] edu), S. D. McDermott (sammcd [at] uchicago [dot] edu), B. Nord (nord [at] fnal [dot] gov) or C. Avestruz (cavestru [at] umich [dot] edu).
+For contributions, questions, or maintenance, contact: E. M. Vavagiakis (ev66 [at] cornell [dot] edu), S. D. McDermott (sammcd [at] uchicago [dot] edu), B. Nord (nord [at] fnal [dot] gov) or C. Avestruz (cavestru [at] umich [dot] edu).
 
 We acknowledge contributions from Maggie Voetberg, Junhe Zhang, Helen Tan, Ioana Corescu, and Antwine Willis.
 
