@@ -43,20 +43,21 @@
 	year = {2012},
 	bdsk-url-1 = {https://doi.org/10.1088/1475-7516/2012/04/027}}
 
-@article{Alonso:2018jzx,
-	archiveprefix = {arXiv},
-	author = {Alonso, David and Sanchez, Javier and Slosar, An\v{z}e},
-	collaboration = {LSST Dark Energy Science},
-	doi = {10.1093/mnras/stz093},
-	eprint = {1809.09603},
-	journal = {Mon. Not. Roy. Astron. Soc.},
-	number = {3},
-	pages = {4127--4151},
-	primaryclass = {astro-ph.CO},
-	title = {{A unified pseudo-C_ell framework}},
-	volume = {484},
-	year = {2019},
-	bdsk-url-1 = {https://doi.org/10.1093/mnras/stz093}}
+@article{alonsoUnifiedPseudoC_2019,
+  author        = {Alonso, David and Sanchez, Javier and Slosar, An{\v{z}}e},
+  title         = {A Unified Pseudo-C_ell Framework},
+  journal       = {Monthly Notices of the Royal Astronomical Society},
+  volume        = {484},
+  number        = {3},
+  pages         = {4127--4151},
+  year          = {2019},
+  month         = apr,
+  doi           = {10.1093/mnras/stz093},
+  eprint        = {1809.09603},
+  archivePrefix = {arXiv},
+  primaryClass  = {astro-ph.CO},
+  collaboration = {LSST Dark Energy Science}
+}
 
 @article{Hu:2001kj,
 	archiveprefix = {arXiv},
@@ -272,7 +273,7 @@ archivePrefix = {arXiv},
   number = {10},
   pages = {012},
   issn = {1475-7516},
-  doi = {2020100515130300},
+  doi = {10.1088/1475-7516/2020/10/012},
   urldate = {2023-05-28},
   abstract = {We present a new pipeline for the efficient generation of synthetic observations of the extragalactic microwave sky, tailored to large ground-based CMB experiments such as the Simons Observatory, Advanced ACTPol, SPT-3G, and CMB-S4. Such simulated observations are a key technical challenge in cosmology because of the dynamic range and accuracy required. The first part of the pipeline generates a random cosmological realization in the form of a dark matter halo catalog and matter displacement field, as seen from a given position. The halo catalog and displacement field are modeled with ellipsoidal collapse dynamics and Lagrangian perturbation theory, respectively. In the second part, the cosmological realization is converted into a set of intensity maps over the range 10--103 GHz using models based on existing observations and hydrodynamical simulations. These maps include infrared emission from dusty star forming galaxies (CIB), Comptonization of CMB photons by hot gas in groups and clusters through the thermal Sunyaev-Zel'dovich effect (tSZ), Doppler boosting by Thomson scattering of the CMB by bulk flows through the kinetic Sunyaev-Zel'dovich effect (kSZ), and weak gravitational lensing of primary CMB anisotropies by the large-scale distribution of matter in the universe. After describing the pipeline and its implementation, we present the Websky maps, created from a realization of the cosmic web on our past light cone in the redshift interval 0},
   langid = {english},
@@ -306,26 +307,6 @@ archivePrefix = {arXiv},
   abstract = {We create realistic, full-sky, half-arcminute resolution simulations of the microwave sky matched to the most recent astrophysical observations. The primary purpose of these simulations is to test the data reduction pipeline for the Atacama Cosmology Telescope (ACT) experiment; however, we have widened the frequency coverage beyond the ACT bands to make these simulations applicable to other microwave background experiments. Some of the novel features of these simulations are that the radio and infrared galaxy populations are correlated with the galaxy cluster populations, the CMB is lensed by the dark matter structure in the simulation via a ray-tracing code, the contribution to the thermal and kinetic Sunyaev-Zel'dovich (SZ) signals from galaxy clusters, groups, and the IGM has been included, and the gas prescription to model the SZ signals matches the most recent X-ray observations. Regarding the contamination of cluster SZ flux by radio galaxies, we find for 148 GHz (90 GHz) only 3\% (4\%) of halos have their SZ decrements contaminated at a level of 20\% or more. We find the contamination levels higher for infrared galaxies. However, at 90 GHz, less than 20\% of clusters with M\_\{200\} {$>$} 2.5 x 10\^{}\{14\} Msun and z{$<$}1.2 have their SZ decrements filled in at a level of 20\% or more. At 148 GHz, less than 20\% of clusters with M\_\{200\} {$>$} 2.5 x 10\^{}\{14\} Msun and z{$<$}0.8 have their SZ decrements filled in at a level of 50\% or larger. Our models also suggest that a population of very high flux infrared galaxies, which are likely lensed sources, contribute most to the SZ contamination of very massive clusters at 90 and 148 GHz. These simulations are publicly available and should serve as a useful tool for microwave surveys to cross-check SZ cluster detection, power spectrum, and cross-correlation analyses.},
   archiveprefix = {arxiv},
   keywords = {Astrophysics - Cosmology and Nongalactic Astrophysics,Astrophysics - Instrumentation and Methods for Astrophysics}
-}
-
-
-@article{alonsoUnifiedPseudoC_2019,
-  title = {A Unified Pseudo-\${{C}}\_{\textbackslash}ell\$ Framework},
-  author = {Alonso, David and Sanchez, Javier and Slosar, An{\v z}e},
-  year = {2019},
-  month = apr,
-  journal = {Mon. Not. Roy. Astron. Soc.},
-  volume = {484},
-  number = {3},
-  eprint = {1809.09603},
-  primaryclass = {astro-ph},
-  pages = {4127--4151},
-  issn = {0035-8711, 1365-2966},
-  doi = {10.1093/mnras/stz093},
-  urldate = {2024-02-26},
-  abstract = {The pseudo-\$C\_{\textbackslash}ell\$ is an algorithm for estimating the angular power and cross-power spectra that is very fast and, in realistic cases, also nearly optimal. The algorithm can be extended to deal with contaminant deprojection and \$E/B\$ purification, and can therefore be applied in a wide variety of scenarios of interest for current and future cosmological observations. This paper presents NaMaster, a public, validated, accurate and easy-to-use software package that, for the first time, provides a unified framework to compute angular cross-power spectra of any pair of spin-0 or spin-2 fields, contaminated by an arbitrary number of linear systematics and requiring \$B\$- or \$E\$-mode purification, both on the sphere or in the flat-sky approximation. We describe the mathematical background of the estimator, including all the features above, and its software implementation in NaMaster. We construct a validation suite that aims to resemble the types of observations that next-generation large-scale structure and ground-based CMB experiments will face, and use it to show that the code is able to recover the input power spectra in the most complex scenarios with no detectable bias. NaMaster can be found at https://github.com/LSSTDESC/NaMaster, and is provided with comprehensive documentation and a number of code examples.},
-  archiveprefix = {arxiv},
-  keywords = {Astrophysics - Cosmology and Nongalactic Astrophysics}
 }
 
 @article{blasCosmicLinearAnisotropy2011,
