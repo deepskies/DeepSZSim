@@ -9,35 +9,27 @@ tags:
 authors:
   - name: Eve M. Vavagiakis
     orcid: 0000-0002-2105-7589
-    equal-contrib: true
     affiliation: "1, 2"
   - name: Samuel D. McDermott
     orcid: 0000-0001-5513-1938
-    equal-contrib: true
     affiliation: "3, 8"
   - name: Humna Awan
     orcid: 0000-0003-2296-7717
-    equal-contrib: true
     affiliation: "4, 5"
   - name: Elaine Y. Ran
     orcid: 0009-0007-1681-4745
-    equal-contrib: true
     affiliation: "2"
   - name: Kush Banker
     orcid: 0009-0000-8099-2609
-    equal-contrib: true
     affiliation: "6"
   - name: Samantha Usman
     orcid: 0000-0003-0918-7185
-    equal-contrib: true
     affiliation: "3"
   - name: Camille Avestruz
     orcid: 0000-0001-8868-0810
-    equal-contrib: true
     affiliation: "4, 5"
   - name: Brian D. Nord
     orcid: 0000-0001-6706-8972
-    equal-contrib: true
     affiliation: "3, 6, 7"
 
 affiliations:
